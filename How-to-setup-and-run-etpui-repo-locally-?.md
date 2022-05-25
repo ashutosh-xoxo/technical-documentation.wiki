@@ -22,4 +22,23 @@ Generate [SSH](https://docs.github.com/en/authentication/connecting-to-github-wi
 
 `Copy (pbcopy < ~/.ssh/id_ed25519.pub)` past the public key from .ssh into Git ssh dashboard
 
+**Step 4: ** - 
+Checkout below code base
+`git clone [git@github.com](mailto:git@github.com):giftxoxodev/etpauth.git`
+
+**Step 5: ** - Install nodemon globally
+`npm install -g nodemon`
+
+**Step 6: ** - Add the chaabi_frontend.js file in the root etpui dir
+- https://github.com/ashutosh-xoxo/technical-documentation/wiki/chaabi_frontend.js-file-sample
+
+**Step 7: ** - Run command the src dir of etpui
+- `nodemon enterprise_frontend.js`
+- `npm start`
+
+
+
+
+
+
 
