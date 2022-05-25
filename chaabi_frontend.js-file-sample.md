@@ -1,6 +1,4 @@
-This the code: 
-
-`global.environment = 'local' //global is node accessible global variables config
+global.environment = 'local' //global is node accessible global variables config
 
  var config = {}
 
@@ -54,4 +52,4 @@ config.default_plan_id = 'plan_GprlTlHIrP1HVT'
 config.group_index = 1
 config.group_menu_id = 1
 
-module.exports = config`
+module.exports = config
